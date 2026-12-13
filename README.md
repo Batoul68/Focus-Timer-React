@@ -33,18 +33,6 @@ http://localhost:5173
 
 Open the URL in your browser to use the timer locally.
 
-To create a production build:
-
-```bash
-npm run build
-```
-
-To preview the production build locally:
-
-```bash
-npm run preview
-```
-
 ### Using the Timer
 
 1. Enter the desired number of minutes in the custom time field.
